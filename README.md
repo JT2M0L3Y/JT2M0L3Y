@@ -58,6 +58,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Before you put on a frown, make absolutely sure there are no smiles available."</p>
+<p>"I begin with an idea and then it becomes something else."</p>
 
-<p>- James M. Beggs</p>
+<p>- Pablo Picasso</p>
