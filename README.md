@@ -58,6 +58,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"I begin with an idea and then it becomes something else."</p>
+<p>"Be miserable. Or motivate yourself. Whatever has to be done, it's always your choice."</p>
 
-<p>- Pablo Picasso</p>
+<p>- Wayne Dyer</p>
