@@ -58,6 +58,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Be miserable. Or motivate yourself. Whatever has to be done, it's always your choice."</p>
+<p>"We must be as courteous to a man as we are to a picture, which we are willing to give the advantage of a good light."</p>
 
-<p>- Wayne Dyer</p>
+<p>- Ralph Waldo Emerson</p>
