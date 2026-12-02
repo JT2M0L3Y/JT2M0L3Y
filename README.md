@@ -58,6 +58,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"We must be as courteous to a man as we are to a picture, which we are willing to give the advantage of a good light."</p>
+<p>"He who angers you conquers you."</p>
 
-<p>- Ralph Waldo Emerson</p>
+<p>- Elizabeth Kenny</p>
