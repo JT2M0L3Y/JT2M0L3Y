@@ -58,6 +58,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"He who angers you conquers you."</p>
+<p>"Courage is going from failure to failure without losing enthusiasm."</p>
 
-<p>- Elizabeth Kenny</p>
+<p>- Winston Churchill</p>
