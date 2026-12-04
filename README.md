@@ -58,6 +58,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Courage is going from failure to failure without losing enthusiasm."</p>
+<p>"If I am not for myself, who will be for me? If I am not for others, what am I? And if not now, when?"</p>
 
-<p>- Winston Churchill</p>
+<p>- Rabbi Hillel</p>
