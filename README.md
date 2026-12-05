@@ -58,6 +58,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"If I am not for myself, who will be for me? If I am not for others, what am I? And if not now, when?"</p>
+<p>"It is not in the stars to hold our destiny but in ourselves."</p>
 
-<p>- Rabbi Hillel</p>
+<p>- William Shakespeare</p>
