@@ -58,6 +58,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"It is not in the stars to hold our destiny but in ourselves."</p>
+<p>"He who knows, does not speak. He who speaks, does not know."</p>
 
-<p>- William Shakespeare</p>
+<p>- Laozi</p>
