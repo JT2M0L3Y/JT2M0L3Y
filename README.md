@@ -58,6 +58,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Love is the attempt to form a friendship inspired by beauty."</p>
+<p>"Life has no blessing like a prudent friend."</p>
 
-<p>- Cicero</p>
+<p>- Euripides</p>
