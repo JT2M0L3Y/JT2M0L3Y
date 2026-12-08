@@ -58,6 +58,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"He who knows, does not speak. He who speaks, does not know."</p>
+<p>"Love is the attempt to form a friendship inspired by beauty."</p>
 
-<p>- Laozi</p>
+<p>- Cicero</p>
