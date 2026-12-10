@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"There is a magnet in your heart that will attract true friends. That magnet is unselfishness, thinking of others first; when you learn to live for others, they will live for you."</p>
+<p>"A heart well prepared for adversity in bad times hopes, and in good times fears for a change in fortune."</p>
 
-<p>- Paramahansa Yogananda</p>
+<p>- Horace</p>
