@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"A heart well prepared for adversity in bad times hopes, and in good times fears for a change in fortune."</p>
+<p>"Happiness is the reward we get for living to the highest right we know."</p>
 
-<p>- Horace</p>
+<p>- Richard Bach</p>
