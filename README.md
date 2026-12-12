@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Happiness is the reward we get for living to the highest right we know."</p>
+<p>"It is never too late to be what you might have been."</p>
 
-<p>- Richard Bach</p>
+<p>- George Eliot</p>
